@@ -15,6 +15,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - For plugin < v4.1.0 use Homebridge UI <= v5.5.0
 - For plugin >= v4.1.0 use Homebridge UI >= v5.13.0
 
+## [4.11.4] - (17.12.2026)
+
+### Changes
+
+- Node.js 22.12 or newer is required, Node.js 20 is no longer supported
+- dependencies updated to the latest versions
+
 ## [4.11.3] - (10.12.2026)
 
 ### Changes
